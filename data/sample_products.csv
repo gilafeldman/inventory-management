@@ -1,0 +1,16 @@
+name,description,category,price,quantity,minimum_stock
+Wireless Keyboard,Bluetooth keyboard with Hebrew layout,Electronics,149.90,40,10
+Optical Mouse,USB optical mouse,Electronics,59.90,60,15
+USB-C Charger,65W fast charger,Electronics,119.00,25,8
+Headphones,Over-ear headphones with microphone,Electronics,249.00,12,5
+Monitor 24 inch,Full HD IPS monitor,Electronics,699.00,8,3
+A4 Paper Pack,500 sheets 80g,Office,24.90,200,50
+Ballpoint Pens (10),Blue ink pens pack,Office,14.90,150,40
+Stapler,Metal stapler up to 25 sheets,Office,34.90,30,10
+Desk Organizer,Wooden desk organizer,Office,79.00,6,8
+Electric Kettle,1.7L stainless steel kettle,Kitchen,139.00,20,5
+Coffee Mugs (4),Ceramic mugs set,Kitchen,69.90,35,10
+Water Bottle,1L reusable bottle,Kitchen,49.90,3,10
+Python Basics,Introductory programming book,Books,89.00,18,5
+Data Science Handbook,Pandas and NumPy guide,Books,129.00,10,4
+Algorithms Workbook,Practice exercises,Books,99.00,0,3

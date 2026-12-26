@@ -1,0 +1,10 @@
+[
+  {"full_name": "Yosef Cohen", "email": "yosef.cohen@example.com", "phone": "050-1234567"},
+  {"full_name": "Moshe Levi", "email": "moshe.levi@example.com", "phone": "052-2345678"},
+  {"full_name": "David Mizrahi", "email": "david.m@example.com", "phone": "054-3456789"},
+  {"full_name": "Sara Katz", "email": "sara.katz@example.com", "phone": "053-4567890"},
+  {"full_name": "Rivka Friedman", "email": "rivka.f@example.com", "phone": "058-5678901"},
+  {"full_name": "Avraham Peretz", "email": "avraham.p@example.com", "phone": "050-6789012"},
+  {"full_name": "Leah Shapira", "email": "leah.shapira@example.com", "phone": "052-7890123"},
+  {"full_name": "Yaakov Biton", "email": "yaakov.b@example.com", "phone": "054-8901234"}
+]

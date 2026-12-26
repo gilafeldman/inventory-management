@@ -1,0 +1,16 @@
+﻿id,name,description,category,price,quantity,minimum_stock,created_at
+1,Wireless Keyboard,Bluetooth keyboard with Hebrew layout,Electronics,149.9,54,10,2026-09-01T09:00:00
+2,Optical Mouse,USB optical mouse,Electronics,59.9,49,15,2026-09-01T09:00:00
+3,USB-C Charger,65W fast charger,Electronics,119.0,6,8,2026-09-01T09:00:00
+4,Headphones,Over-ear headphones with microphone,Electronics,249.0,11,5,2026-09-01T09:00:00
+5,Monitor 24 inch,Full HD IPS monitor,Electronics,699.0,2,3,2026-09-01T09:00:00
+6,A4 Paper Pack,500 sheets 80g,Office,24.9,186,50,2026-09-01T09:00:00
+7,Ballpoint Pens (10),Blue ink pens pack,Office,14.9,136,40,2026-09-01T09:00:00
+8,Stapler,Metal stapler up to 25 sheets,Office,34.9,26,10,2026-09-01T09:00:00
+9,Desk Organizer,Wooden desk organizer,Office,79.0,6,8,2026-09-01T09:00:00
+10,Electric Kettle,1.7L stainless steel kettle,Kitchen,139.0,5,5,2026-09-01T09:00:00
+11,Coffee Mugs (4),Ceramic mugs set,Kitchen,69.9,31,10,2026-09-01T09:00:00
+12,Water Bottle,1L reusable bottle,Kitchen,49.9,1,10,2026-09-01T09:00:00
+13,Python Basics,Introductory programming book,Books,89.0,13,5,2026-09-01T09:00:00
+14,Data Science Handbook,Pandas and NumPy guide,Books,129.0,8,4,2026-09-01T09:00:00
+15,Algorithms Workbook,Practice exercises,Books,99.0,0,3,2026-09-01T09:00:00
